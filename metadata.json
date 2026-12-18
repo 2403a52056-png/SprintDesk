@@ -1,0 +1,8 @@
+{
+  "name": "SprintDesk",
+  "description": "Smart Issue Tracking & Project Management Platform for software development teams to manage projects, tasks, Kanban workflows, bugs, and team collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
